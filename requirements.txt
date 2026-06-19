@@ -113,7 +113,7 @@ starlette==1.0.0
 -e git+https://github.com/TatendaTy/portfolio-project@01061d68896a5ccb5cf023516cc89647633579ae#egg=swcpy_tydennis0501&subdirectory=sdk
 tenacity==9.1.4
 threadpoolctl==3.6.0
-tornado==6.5.5
+tornado==6.5.7
 traitlets==5.14.3
 typer==0.25.0
 typing-inspection==0.4.2
