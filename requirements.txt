@@ -64,7 +64,7 @@ multidict==6.7.1
 nest-asyncio==1.6.0
 numpy==2.4.4
 ollama==0.6.1
-onnx==1.21.0
+onnx==1.22.0
 onnxruntime==1.25.0
 orjson==3.11.8
 ormsgpack==1.12.2
